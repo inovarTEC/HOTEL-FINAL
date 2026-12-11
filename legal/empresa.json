@@ -1,0 +1,10 @@
+{
+ "razaoSocial": "[PREENCHER: razão social da empresa]",
+ "nomeFantasia": "Hotel Task",
+ "cnpj": "[PREENCHER: CNPJ]",
+ "endereco": "[PREENCHER: endereço completo da empresa]",
+ "emailSuporte": "[PREENCHER: e-mail de suporte]",
+ "emailPrivacidade": "[PREENCHER: e-mail do encarregado de dados (DPO)]",
+ "encarregado": "[PREENCHER: nome do encarregado de dados]",
+ "foro": "[PREENCHER: cidade e estado do foro, ex.: Recife/PE]"
+}

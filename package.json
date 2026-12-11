@@ -1,0 +1,16 @@
+{
+ "name": "hotel-task",
+ "version": "0.7.0",
+ "private": true,
+ "scripts": {
+  "start": "node server.js",
+  "static": "npx serve -l 8000 .",
+  "test": "node test/sync.test.js && node test/auth.test.js && node test/estoque.test.js && node test/arquivos.test.js && node test/cobranca.test.js && node test/parte5.test.js && node test/parte6.test.js"
+ },
+ "dependencies": {
+  "@netlify/database": "*",
+  "@netlify/functions": "*",
+  "@netlify/blobs": "*",
+  "web-push": "*"
+ }
+}
